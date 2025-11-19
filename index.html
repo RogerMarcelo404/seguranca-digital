@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Segurança Digital na Prática</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header class="topo">
+        <div class="container topo__content">
+            <h1 class="logo">Segurança Digital na Prática</h1>
+            <nav class="menu">
+                <a href="#home">Início</a>
+                <a href="#dicas">Dicas Rápidas</a>
+                <a href="#quiz">Quiz</a>
+                <a href="#projeto">Projeto</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- HOME -->
+        <section id="home" class="secao secao--hero">
+            <div class="container hero__grid">
+                <div>
+                    <h2>Proteja seu pequeno negócio no mundo digital</h2>
+                    <p>
+                        Pequenas empresas também são alvo de golpes virtuais. 
+                        Este site foi criado para ajudar empreendedores a entender, na prática,
+                        como aumentar a segurança digital do dia a dia com ações simples e eficientes.
+                    </p>
+                    <ul class="lista-marcadores">
+                        <li>Dicas simples e diretas</li>
+                        <li>Quiz informativo</li>
+                    </ul>
+                    <a class="btn" href="#dicas">Ver dicas agora</a>
+
+                </div>
+                <div class="hero__card">
+                    <h3>Por que se preocupar com segurança digital?</h3>
+                    <p>
+                        Vazamento de dados, golpes por WhatsApp, e-mails falsos e fraudes em pagamentos
+                        podem trazer prejuízos financeiros e afetar a confiança dos seus clientes.
+                    </p>
+                    <p>
+                        Com alguns cuidados básicos, já é possível reduzir muito esses riscos.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- DICAS RÁPIDAS -->
+        <section id="dicas" class="secao">
+            <div class="container">
+                <h2>Dicas rápidas de segurança digital</h2>
+                <p>Comece aplicando estes cuidados no seu negócio:</p>
+
+                <div class="cards-grid">
+                    <article class="card">
+                        <h3>1. Senhas fortes e únicas</h3>
+                        <p>
+                            Use senhas com letras maiúsculas, minúsculas, números e símbolos.
+                            Evite datas de aniversário, nomes óbvios ou sequências como <strong>123456</strong>.
+                        </p>
+                        <p>
+                            Sempre que possível, ative a <strong>verificação em duas etapas</strong> 
+                            (2FA) nas contas importantes, como e-mail, redes sociais e sistemas financeiros.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <h3>2. Desconfie de e-mails e links suspeitos</h3>
+                        <p>
+                            Golpes costumam usar mensagens urgentes, erros de português e pedidos de dados pessoais.
+                            Antes de clicar em links, verifique o endereço do remetente e o site de destino.
+                        </p>
+                        <p>
+                            Nunca informe senhas ou códigos recebidos por SMS/WhatsApp para terceiros.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <h3>3. Faça backups regularmente</h3>
+                        <p>
+                            Mantenha cópias de segurança dos dados importantes do seu negócio
+                            (planilhas, documentos, cadastros de clientes) em mais de um local:
+                            por exemplo, HD externo e nuvem.
+                        </p>
+                        <p>
+                            Defina uma rotina, como <strong>backup semanal</strong>, e documente onde as cópias foram salvas.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <h3>4. Mantenha tudo atualizado</h3>
+                        <p>
+                            Atualize o sistema operacional do computador e do celular, além de navegadores e aplicativos.
+                            As atualizações corrigem falhas de segurança que podem ser exploradas por criminosos.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <h3>5. Antivírus e proteção dos dispositivos</h3>
+                        <p>
+                            Utilize um antivírus confiável e mantenha-o sempre atualizado.
+                            Bloqueie o acesso físico aos equipamentos, utilizando senha ou biometria.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <h3>6. Cuidado com Wi-Fi público</h3>
+                        <p>
+                            Evite acessar sistemas bancários ou informações sensíveis em redes Wi-Fi públicas ou abertas.
+                            Se precisar, use conexão móvel (4G/5G) ou uma VPN confiável.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- QUIZ -->
+        <section id="quiz" class="secao secao--quiz">
+            <div class="container">
+                <h2>Quiz: Você está protegido digitalmente?</h2>
+                <p>
+                    Responda às perguntas abaixo e veja como anda a segurança digital do seu negócio.
+                </p>
+
+                <form id="quiz-form" class="quiz">
+                    <div class="quiz__pergunta">
+                        <p><strong>1.</strong> Qual é a melhor opção de senha para uma conta importante?</p>
+                        <label><input type="radio" name="q1" value="a" /> 1234567</label>
+                        <label><input type="radio" name="q1" value="b" /> nome_da_empresa2024</label>
+                        <label><input type="radio" name="q1" value="c" /> M3uNegócio!2024#</label>
+                    </div>
+
+                    <div class="quiz__pergunta">
+                        <p><strong>2.</strong> Você recebe um e-mail dizendo que sua conta será bloqueada em 1 hora se não clicar em um link. O que fazer?</p>
+                        <label><input type="radio" name="q2" value="a" /> Clicar rapidamente para não perder o acesso.</label>
+                        <label><input type="radio" name="q2" value="b" /> Ignorar o e-mail e excluir sem pensar.</label>
+                        <label><input type="radio" name="q2" value="c" /> Conferir o remetente, acessar o site oficial digitando o endereço no navegador e verificar por lá.</label>
+                    </div>
+
+                    <div class="quiz__pergunta">
+                        <p><strong>3.</strong> Sobre backups, qual prática é mais adequada?</p>
+                        <label><input type="radio" name="q3" value="a" /> Fazer backup uma vez por ano é suficiente.</label>
+                        <label><input type="radio" name="q3" value="b" /> Fazer backups periódicos e manter cópias em locais diferentes (por exemplo, nuvem e HD externo).</label>
+                        <label><input type="radio" name="q3" value="c" /> Guardar tudo apenas no computador da empresa.</label>
+                    </div>
+
+                    <div class="quiz__pergunta">
+                        <p><strong>4.</strong> Qual atitude é mais segura em relação a atualizações?</p>
+                        <label><input type="radio" name="q4" value="a" /> Adiar atualizações para “não atrapalhar”.</label>
+                        <label><input type="radio" name="q4" value="b" /> Manter o sistema operacional e aplicativos sempre atualizados.</label>
+                        <label><input type="radio" name="q4" value="c" /> Atualizar somente quando o computador começa a travar.</label>
+                    </div>
+
+                    <div class="quiz__pergunta">
+                        <p><strong>5.</strong> Em relação ao uso de WhatsApp para o negócio, qual cuidado é importante?</p>
+                        <label><input type="radio" name="q5" value="a" /> Compartilhar códigos de verificação com quem disser ser “suporte”.</label>
+                        <label><input type="radio" name="q5" value="b" /> Ativar verificação em duas etapas no aplicativo e nunca compartilhar códigos recebidos por SMS.</label>
+                        <label><input type="radio" name="q5" value="c" /> Usar o WhatsApp sem senha na tela do celular para facilitar o uso.</label>
+                    </div>
+
+                    <button type="button" id="btn-quiz" class="btn">Ver resultado</button>
+                </form>
+
+                <div id="quiz-resultado" class="quiz__resultado escondido"></div>
+            </div>
+        </section>
+
+        <!-- RECURSOS -->
+        <section id="projeto" class="secao">
+            <div class="container">
+                <h2>Sobre o projeto</h2>
+                <p>
+                    Este site foi desenvolvido como parte de um projeto de extensão do curso de Análise e Desenvolvimento de Sistemas, com foco em educação digital para pequenos negócios.
+                </p>
+                <p>
+                    Objetivo: tornar a segurança digital mais acessível, prática e próxima da realidade de microempreendedores, autônomos e pequenas empresas.
+                </p> 
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <div class="container rodape__content">
+            <p>Segurança Digital na Prática &copy; 2025</p>
+            <p class="rodape__mini">
+                Projeto de extensão UCEFF – Conteúdo educativo, sem fins comerciais.
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
